@@ -257,15 +257,15 @@ $page->renderContentStart();
         $skills = [
             [
                 "text" => "PHP",
-                "description" => "<p>Frameworks (Wordpress, Laravel &amp; in-house), libraries &amp; APIs</p>",
+                "description" => "<p>Frameworks (Laravel, Wordpress &amp; in-house), libraries &amp; REST APIs</p>",
             ],
             [
                 "text" => "SQL",
                 "description" => "<p>MySQL/MariaDB</p>",
             ],
             [
-                "text" => "Python",
-                "description" => "<p>flask &amp; graphics.py</p>",
+                "text" => "Others",
+                "description" => "<p>Java, Python (flask &amp; graphics.py)</p>",
             ],
         ];
         renderSkills("Backend", $skills);
@@ -273,11 +273,11 @@ $page->renderContentStart();
         $skills = [
             [
                 "text" => "JavaScript",
-                "description" => "<p>AngularJS, Node.js (socket.io &amp; Express) &amp;jQuery</p>",
+                "description" => "<p>React, AngularJS, Node.js (socket.io &amp; Express) &amp; jQuery</p>",
             ],
             [
                 "text" => "HTML &amp; CSS",
-                "description" => "<p>Templating engines (Blade &amp; Twig) &amp; SCSS</p>",
+                "description" => "<p>Templating engines (Twig &amp; Blade) &amp; SCSS</p>",
             ],
         ];
         renderSkills("Frontend", $skills);
